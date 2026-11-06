@@ -11,5 +11,6 @@
 7. [Challenges in Machine Learning](7.md)
 8. [Applications of Machine Learning](8.md)
 9. [Machine Learning Development Life Cycle](9.md)
-
-> Youtube Video Transcription Tool [Link](https://tactiq.io/tools/youtube-transcript)
+10. Difference between Data Scientist, Data Analyst, Data Engineer and ML Engineer
+11. [What are Tensors](11.md)
+12. Installing Anaconda for Data Science
