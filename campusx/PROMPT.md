@@ -33,6 +33,9 @@ IMPORTANT: Your response must be raw Python source code presented in exactly ONE
 
 ### Lecture Transcript:
 [PASTE TRANSCRIPT HERE]
+
+Notes:
+Please don't write too much in the notes, they should be very short, concise and easy to understand
 ```
 
 #### Additional to add your MD notes too

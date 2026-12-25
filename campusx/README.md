@@ -14,3 +14,7 @@
 10. Difference between Data Scientist, Data Analyst, Data Engineer and ML Engineer
 11. [What are Tensors](11.md)
 12. Installing Anaconda for Data Science
+13. [End to End Toy Project](13.md)
+14. [How to Frame a Machine Learning Problem](14.md)
+15. [Working with CSV files](15.md)
+16. Working with JSON/SQL
