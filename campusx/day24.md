@@ -11,9 +11,9 @@
   - Standard Deviation = 1
 - Formula:
 
-  \[
+  $$[
   z = \frac{x - \mu}{\sigma}
-  \]
+  ]$$
 
   where μ = mean and σ = standard deviation.
 
